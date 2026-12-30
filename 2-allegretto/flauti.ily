@@ -30,4 +30,7 @@ flauti_satz_ii = \relative c'' {
 	<< a,4 a' >> r                                     |
 % 91
 	r2 | r2 |
+	<fis, fis'>4 <fis fis'>8-. <gis gis'>-. | <a a'>4-.( <a a'>-.) |
+	<e e'>4 <e e'>8-. <e e'>-. | <e e'>4-.( <e e'>-.) |
+	<e e'>4 <fis fis'>8-. <gis gis'>-. | <a a'>4 r |
 }

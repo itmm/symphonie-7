@@ -29,5 +29,7 @@ fagotti_satz_ii = \relative c' {
 	<< e4 e' >> << e,8 e' >> << e, e' >> | << e,4 e' >> << e, e' >> |
 	<< e,4 e' >> fis,8 gis               | a4 r                     |
 % 91
-	g4 g8-. a-. | b4-.( b-.) |
+	g4 g8-. a-. | b4-.( b-.) | fis4 fis8-. gis-. | a4-.( a-.) |
+	<e e'>4 <e e'>8-. <e e'>-. | <e e'>4-.( <e e'>-.) | e4 fis8-. gis-. | a4 r |
+% 99
 }

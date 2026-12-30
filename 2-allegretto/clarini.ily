@@ -13,5 +13,7 @@ clarini_satz_ii = \relative c'' {
 	e4 r          | r2                | e4 r     | << a,, a' >> r  |
 	<< a, a' >> r | e' << a,, a' >> | e'4 e8 e | << a,,4 a' >> r |  
 % 91
-	e'4 r | r2 |
+	e'4 r | r2 | e4 r | <a,, a'>4 r |
+	<a a'>4 r | e''4 <a,, a'> | e''4 e8 e | <a,, a'>4 r |
+% 99
 }

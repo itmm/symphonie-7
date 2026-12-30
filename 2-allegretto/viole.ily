@@ -56,4 +56,7 @@ viole_satz_ii = \relative c {
 	\times 2/3 { r8 gis b } e,4 | \times 2/3 { r8 a a' } \times 2/3 { a,8 a b } |
 % 91
 	\times 2/3 { c8 g c } c,4 | \times 2/3 { r8 b' b' } b,4 |
+	\times 2/3 { r8 b d } d,4 | \times 2/3 { r8 a' a' } a,4 |
+	\times 2/3 { r8 a c } e,4 | \times 2/3 { r8 gis b } <e, a>4 |
+	\times 2/3 { r8 gis e' } \times 2/3 { e,8 e e' } | a,4 r |
 }	

@@ -37,5 +37,6 @@ violine_ii_satz_ii = \relative c' {
 	r8 c( e e,) | r dis'( b' b,) | r b( d d,)  | r cis'( a' a,) |
 	r8 c( e e,)  | r b'( e e,)    | r b'( e e,) | r c'( e e,)    |
 % 91
-	r8 c'( e e,) | r dis'( b' b,) |
+	r8 c'( e e,) | r dis'( b' b,) | r b( d d,) | r cis'( a' a,) |
+	r8 c( e e,) | r b'( e e,) | r b'( e <e, d'>) | <e c'>4 r |
 }

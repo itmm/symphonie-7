@@ -24,5 +24,6 @@ oboi_satz_ii = \relative c'' {
 % 87
 	e4 e8 e | e4 e | e fis8 gis | a4 r | 
 % 91
-	g4 g8-. a-. | b4-.( b-.) |
+	g4 g8-. a-. | b4-.( b-.) | fis4 fis8-. gis-. | a4-.( a-.) |
+	e4 e8-. e-. | e4-.( e-.) | e4 fis8-. gis-. | a4 r |
 }
