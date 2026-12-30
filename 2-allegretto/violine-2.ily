@@ -27,14 +27,15 @@ violine_ii_satz_ii = \relative c' {
 	\acciaccatura { b16 c } d4.( c16 b) | a8-. a16( b) c8-. c16( d) |
 % 67
 	e2(\f                               | dis)        |
-	d8( b16 cis d8 e16 d)               | c8( dis c4) |
+	d8( b16 cis d8 e16 d)               | d8( cis c4) |
 	c2(                                 | b4 c)       |
 	\acciaccatura { b16 c } d4.( c16 b) | a4 r        |
 % 75
 	r8\ff a( c e,) | r b'( d e,) | r b'( d gis,) | r c( e a,) |
-	r8 a( c c,)    | r c'( e e,) | r c'( e g,)   | r c( e g,) |
+	r8 a( c c,)    | r c'( e e,) | r b'( d g,)   | r c( e g,) |
 % 83
 	r8 c( e e,) | r dis'( b' b,) | r b( d d,)  | r cis'( a' a,) |
-	r c( e e,)  | r b'( e e,)    | r b'( e e,) | r c'( e e,)    |
+	r8 c( e e,)  | r b'( e e,)    | r b'( e e,) | r c'( e e,)    |
 % 91
+	r8 c'( e e,) | r dis'( b' b,) |
 }

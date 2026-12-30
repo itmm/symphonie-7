@@ -33,7 +33,7 @@
 			\new StaffGroup <<
 				\new Staff \with { instrumentName = "Flauti" } { \flauti_satz_ii }
 				\new Staff \with { instrumentName = "Oboi" } { \oboi_satz_ii }
-				\new Staff \with { instrumentName = "Clarinetti" } { \transpose bes c \clarinetti_satz_ii }
+				\new Staff \with { instrumentName = "Clarinetti" } { \transpose a c \clarinetti_satz_ii }
 				\new Staff \with { instrumentName = "Fagotti" } { \fagotti_satz_ii }
 			>>
 
@@ -73,6 +73,7 @@
 	}
 	\score {
 		<<
+			\tempo 4 = 76
 			% Holzbläser-Gruppe
 			\new Staff \with { midiInstrument = "flute" } { \flauti_satz_ii }
 			\new Staff \with { midiInstrument = "oboe" } { \oboi_satz_ii }
@@ -80,7 +81,7 @@
 			\new Staff \with { midiInstrument = "bassoon" } { \fagotti_satz_ii }
 
 			% Blechbläser-Gruppe
-			\new Staff \with { midiInstrument = "english horn" } { \corni_satz_ii }
+			\new Staff \with { midiInstrument = "french horn" } { \corni_satz_ii }
 			\new Staff \with { midiInstrument = "trumpet" } { \clarini_satz_ii }
 
 			% Schlagwerk

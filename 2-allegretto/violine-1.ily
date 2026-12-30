@@ -13,7 +13,7 @@ violine_i_satz_ii = \relative c'' {
 	g4 g8-. a-. | b4-.( b-.) | fis4 fis8-. gis-. | a4-.( a-.) |
 	e4 e8-. e-. | e4-.( e-.) | e4 fis8-. gis-.   | a4 r       |
 % 67
-	g4\f g8-. a-. | b4 b       | fis fis8-. gis-. | a4-.( a-.) |
+	g4\f g8-. a-. | b4-.( b-.)       | fis fis8-. gis-. | a4-.( a-.) |
 	e4 e8-. e-.   | e4-.( e-.) | e fis8-. gis-.   | a4 r       |
 % 75
 	c2\ff                               | b                |
@@ -26,4 +26,5 @@ violine_i_satz_ii = \relative c'' {
 	c2(    | b4 c) |
 	\acciaccatura { b16 c } d4.( c16 b) | a8-. a,16( b) c8-. c16 d |
 % 91
+	e4( e') | dis2 |
 }

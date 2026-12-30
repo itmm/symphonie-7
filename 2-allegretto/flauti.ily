@@ -29,4 +29,5 @@ flauti_satz_ii = \relative c'' {
 	<< e, e' >> << fis,8 fis'-. >> << gis,-. gis'-. >> |
 	<< a,4 a' >> r                                     |
 % 91
+	r2 | r2 |
 }
