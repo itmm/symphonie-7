@@ -47,4 +47,13 @@ bassi_satz_ii = \relative c {
 	b,4 \times 2/3 { r8 b b' } | a,4 \times 2/3 { r8 a a' } |
 	a,4 \times 2/3 { r8 a a' } | gis,4 \times2/3 { r8 a a' } |
 	e,4 \times 2/3 { r8 e e' } | a,4 r |
+% 99
+	r2 | r | e4 fis8 gis \bar "||"
+
+% 102
+	\key a \major
+	a4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
+	a,4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
+% 110
+	a,4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
 }

@@ -26,4 +26,12 @@ oboi_satz_ii = \relative c'' {
 % 91
 	g4 g8-. a-. | b4-.( b-.) | fis4 fis8-. gis-. | a4-.( a-.) |
 	e4 e8-. e-. | e4-.( e-.) | e4 fis8-. gis-. | a4 r |
+% 99
+	e4 <e fis>8-. <e gis>-. | <e a>4 r | r2 \bar "||"
+
+% 102
+	\key a \major
+	r2 | r | r | r | r | r | r | r |
+% 110
+	r4 <e g>~ | <e g>2~ | <e g>4( <d fis>8) r | r2 |
 }

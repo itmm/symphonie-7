@@ -30,4 +30,11 @@ corni_satz_ii = \relative c' {
 	<e, e'>4 <e e'>8-. <e e'>-. | <e e'>4-.( <e e'>-.) |
 	<e e'>4 fis'8-. gis-. | a4 r |
 % 99
+	<e, e'>4 <e e'>8-. <e e'>-. | e'4 r | r2 \bar "||"
+
+% 102
+	\key a \major
+	r2 | r | r | r | r | r | r | r |
+% 110
+	r2 | r | r | r |
 }

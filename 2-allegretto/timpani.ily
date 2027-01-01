@@ -13,4 +13,11 @@ timpani_satz_ii = \relative c {
 % 91
 	e'4 r | r2 | e4 r | a, r | a r | e'4 a, | e'4 e8 e | a,4 r |
 % 99
+	r2 | r | r \bar "||"
+
+% 102
+	\key a \major
+	r2 | r | r | r | r | r | r | r |
+% 110
+	r2 | r | r | r |
 }

@@ -3,6 +3,7 @@
 \header {
 	title = "Sinfonie Nr. 7"
 	composer = "Ludwig van Beethoven"
+	tagline = ##f
 }
 
 \paper {

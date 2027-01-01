@@ -31,4 +31,25 @@ violine_i_satz_ii = \relative c'' {
 	c2( | b4 c) |
 	\acciaccatura { b16 c } d4.( c16 b) | a4 r |
 % 99
+	\acciaccatura { b,16 c } d4.( c16 b) |
+	a4 r |
+	r \times 2/3 { e'8( d b) } \bar "||"
+
+% 102
+	\key a \major
+	\times 2/3 { e8( cis a } \times 2/3 { cis a e) } |
+	\times 2/3 { a8( e cis } \times 2/3 { cis' a e) } |
+	\times 2/3 { cis'8( fis, d } \times 2/3 { b' fis d) } |
+	\times 2/3 { b'8( fis d } \times 2/3 { a' cis, a') } |
+	\times 2/3 { b,8( d gis } \times 2/3 { a cis, a' } |
+	\times 2/3 { d,8 fis b } \times 2/3 { cis e, cis' } |
+	\times 2/3 { fis,8 a d } \times 2/3 { e gis, e') } |
+	\times 2/3 { d8( gis, b } \times 2/3 { a cis a') } |
+% 110
+	\times 2/3 { a8( cis, a } \times 2/3 { e' cis g } |
+	\times 2/3 { cis8 g e } \times 2/3 { e' cis g) } |
+	\times 2/3 { e'8( cis g } \times 2/3 { fis d' e } |
+	\times 2/3 { fis8 d fis, } \times 2/3 { e cis' e } |
+	\times 2/3 { d8 b e,) } \times 2/3 { e( a cis) } |
+
 }

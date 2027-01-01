@@ -59,4 +59,15 @@ viole_satz_ii = \relative c {
 	\times 2/3 { r8 b d } d,4 | \times 2/3 { r8 a' a' } a,4 |
 	\times 2/3 { r8 a c } e,4 | \times 2/3 { r8 gis b } <e, a>4 |
 	\times 2/3 { r8 gis e' } \times 2/3 { e,8 e e' } | a,4 r |
+% 99
+	r2 | r | r \bar "||"
+
+% 102
+	\key a \major
+	<cis, e>2~ | <cis e> |
+	<d fis>2~ | <d fis>4( <cis e>8 cis') |
+	<b d>4( <a cis>8 <cis, e> | <d fis>4 e |
+	fis4 gis) | gis( e8) e |
+% 110
+	e4( cis)~ | cis2~ | cis4( d~ | d e) |
 }	

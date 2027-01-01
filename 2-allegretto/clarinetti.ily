@@ -35,4 +35,16 @@ clarinetti_satz_ii = \relative c'' {
 	<fis fis'>4 <fis fis'>8-. <gis gis'>-. | <a a'>4-.( <a a'>-.) |
 	<e e'>4 <e e'>8-. <e e'>-. | <e e'>4-.( <e e'>-.) |
 	<e e'>4 <fis fis'>8-. <gis gis'>-. | <a a'>4 r |
+% 99
+	<b d>4 <b d>8-. <b d>-. | <a c>4 r | r e'4~ \bar "||"
+
+% 102
+	\key a \major
+	e4( cis | a cis) |
+	cis( <d, b'>~ | <d b'> <cis a'> |
+	<b gis'>4 <cis a'> | <d b'> <e cis'> |
+	<fis d'> <gis e'> | <b d> <a cis>8 <cis a'>) |
+% 110
+	<cis a'>4( <cis e> | <a cis> <cis e>) |
+	<cis e>4( <d fis>~ | <d fis> <cis e>) |
 }

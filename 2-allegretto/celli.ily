@@ -60,5 +60,14 @@ celli_satz_ii = \relative c {
 	\times 2/3 { b8 b' d } b,4 | \times 2/3 { a8 a a' } a,4 |
 	\times 2/3 { a8 a' c } a,4 | \times 2/3 { gis8 gis' b } gis,4 |
 	\times 2/3 { e8 gis' e' } \times 2/3 { e,8 e e } | a,4 r |
+% 99
+	r2 | r | e4 fis8 gis \bar "||"
+
+% 102
+	\key a \major
+	a4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
+	a,4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
+% 110
+	a,4 a'8 a | a,4 a'8 a | a,4 a'8 a | a,4 a'8 a |
 }
 

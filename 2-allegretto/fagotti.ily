@@ -32,4 +32,15 @@ fagotti_satz_ii = \relative c' {
 	g4 g8-. a-. | b4-.( b-.) | fis4 fis8-. gis-. | a4-.( a-.) |
 	<e e'>4 <e e'>8-. <e e'>-. | <e e'>4-.( <e e'>-.) | e4 fis8-. gis-. | a4 r |
 % 99
+	<b d>4 <b d>8-. <b d>-. | <a c>4 r | r e'~ \bar "||"
+
+% 102
+	\key a \major
+	e4( cis | a cis) |
+	cis4( <d, b'>~ | <d b'> <cis a'> |
+	<b gis'>4 <cis a'> | <d b'> <e cis'> |
+	<fis d'>4 <gis e'> | <b d> <a cis>8 <cis e>) |
+% 110
+	<cis e>2( | <a cis>4 <cis e>) |
+	<cis e>4( <d fis>~ | <d fis> <cis e>) |
 }
